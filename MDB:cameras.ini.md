@@ -30,7 +30,8 @@ znear = 2.0
 
 ### ThirdPersonCamera Section
 ```ini
-[WinCamera] fovx = FLOAT
+[WinCamera]
+fovx = FLOAT
 ```
 |Parameter|Information|
 |--|--|
@@ -38,7 +39,8 @@ znear = 2.0
 
 ### TurretCamera Section
 ```ini
-[WinCamera] fovx = FLOAT
+[WinCamera] 
+fovx = FLOAT
 ```
 |Parameter|Information|
 |--|--|
@@ -46,7 +48,8 @@ znear = 2.0
 
 ### RearViewCamera Section
 ```ini
-[WinCamera] fovx = FLOAT
+[WinCamera] 
+fovx = FLOAT
 ```
 |Parameter|Information|
 |--|--|
@@ -54,7 +57,8 @@ znear = 2.0
 
 ### DeathCamera Section
 ```ini
-[WinCamera] fovx = FLOAT
+[WinCamera] 
+fovx = FLOAT
 ```
 |Parameter|Information|
 |--|--|
