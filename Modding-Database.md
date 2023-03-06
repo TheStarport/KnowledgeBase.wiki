@@ -1,8 +1,8 @@
 # Root Folder
 
-* [[MDB:DATA|DATA]]
-* [[MDB:DLLS|DLLS]]
-* [[MDB:EXE|EXE]]
+* [[DATA|MDB:DATA]]
+* [[DLLS|MDB:DLLS]]
+* [[EXE|MDB:EXE]]
 
 ## Guidelines For Editors
 When creating or modifying the database, please follow these guidelines:
